@@ -1,12 +1,12 @@
 {
-  "name": "capital-city-computer-theme",
+  "name": "capitalcitycomputer",
   "version": "1.1.0",
   "description": "Custom WordPress theme for Capital City Computer, a Nashville computer-repair service. SCSS + Laravel Mix build.",
   "author": "Michael Gifford",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/MichaelPGifford/capital-city-computer-theme.git"
+    "url": "https://github.com/MichaelPGifford/capitalcitycomputer.git"
   },
   "keywords": [
     "wordpress",
