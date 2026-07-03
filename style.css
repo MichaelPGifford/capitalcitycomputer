@@ -1,0 +1,20 @@
+/*
+Theme Name: Capital City Computer
+Theme URI: https://github.com/MichaelPGifford/capital-city-computer-theme
+Author: Michael Gifford
+Author URI: https://github.com/MichaelPGifford
+Description: A custom, hand-built WordPress theme for Capital City Computer, a residential computer-repair service in Nashville, TN. Built from scratch in 2020 with a SCSS/Laravel Mix asset pipeline, custom PHP page templates, and hand-drawn SVG artwork.
+Version: 1.1.0
+Requires at least: 5.0
+Requires PHP: 7.2
+License: MIT
+License URI: https://opensource.org/licenses/MIT
+Text Domain: ccc-theme
+Tags: custom-theme, business, computer-repair
+*/
+
+/*
+ * Component styles live in src/*.scss and are compiled to dist/app.css
+ * via Laravel Mix (see webpack.mix.js). This file only carries the theme
+ * header that WordPress requires.
+ */

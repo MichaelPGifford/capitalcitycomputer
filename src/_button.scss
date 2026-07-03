@@ -1,0 +1,35 @@
+@import 'colors';
+.btn {
+    background: $blue-gradient;
+    text-align: center;
+    color: white !important;
+    font-weight: bold;
+    font-size:24px;
+    border-radius: 8px;
+}
+.btn-white {
+    background-color: #fff;
+    padding: 18px 5%;
+    cursor: pointer;
+    p {
+        background: $blue-gradient;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-size: 24px;
+        margin: auto;
+        cursor: pointer;
+    }
+}
+
+
+@media (max-width: 1024px){
+    .btn {
+        font-size: 12px;
+        
+    }
+    .btn-white {
+        p {
+            font-size: 12px;
+        }
+    }
+}

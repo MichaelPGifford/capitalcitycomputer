@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build/OS/editor noise
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.idea/
+.vscode/
+
+# Environment / secrets (never commit WordPress config or credentials)
+.env
+wp-config.php
+
+# Laravel Mix hot-reload artifact
+hot

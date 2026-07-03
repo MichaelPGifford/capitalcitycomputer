@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap');
+@import "node_modules/bootstrap/scss/bootstrap";
+@import 'button';
+body, html {
+    height: 100%;
+    font-family: 'Roboto', sans-serif;
+}
+
+@import 'header';
+@import 'hero';
+@import 'featurette';
+@import 'subheader';
+@import 'award';
+@import 'caller';
+@import 'footer';
+
+@import 'locations';
+@import 'testimonials';
+@import 'reviewus';
+@import 'quotes';
+@import 'careers';
+@import 'services';
+@import 'computer-repair';

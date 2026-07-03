@@ -1,0 +1,48 @@
+.reviewus {
+    .reviewus-header {
+        text-align: center; 
+        .big {
+            color: #343f41;
+            font-size: 32px;
+            font-weight: 700;
+        }
+        .little {
+            font-size: 16px;
+            color: #737b7d;
+        }
+    }
+    .places {
+        display: flex;
+        padding-top: 1%;
+        padding-bottom: 5%;
+        .display {
+            flex: 1;
+            div {
+                display: flex;
+                justify-content: center;
+            }
+            a, p {
+                text-align: center;
+            }
+        }
+    }
+}
+
+@media (max-width: 1024px) {
+    .reviewus {
+        .reviewus-header {
+            .big {
+                font-size: 16px;
+            }
+            .little {
+                font-size: 12px;
+            }
+        }
+
+        .places{
+            .display {
+                font-size: 12px;
+            }
+        }
+    }
+}

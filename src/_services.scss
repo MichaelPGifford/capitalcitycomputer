@@ -1,0 +1,270 @@
+.services-container {
+}
+.services-heading {
+    padding: 75px 12%;
+    p {
+        text-align: center;
+        font-size: 48px;
+        font-weight: bold;
+        color: #3b3b3b;
+    }
+    
+}
+.picture-box {
+    display: flex;
+    padding: 0 15%;
+    justify-content: center;
+    .printer {
+        img {
+            width: 158px;
+            height: 152px;
+        }
+    }
+    .pc {
+        img {
+            width: 341px;
+            height: 204px;
+        }
+    }
+    .phone {
+        img {
+            width: 337px;
+            height: 190px;
+        }
+    }
+    div {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+    }
+}
+.discover {
+    display: flex;
+    padding: 10px 15%;
+    justify-content: center;
+    a {
+        font-size: 24px;
+        font-weight: 700;
+        color: #3c64b1;
+        flex: 1;
+        text-align: center;
+    }
+}
+.click-call {
+    padding-top: 50px;
+    p {
+        text-align: center;
+        font-size: 24px;
+        font-weight: bold;
+    }
+    .blue {
+        color: #3C64B1;
+    }
+}
+.icon-clickers {
+    padding-top: 100px;
+    .printer {
+        display: flex;
+        justify-content: center;
+        img{
+            width: 290px;
+            height: 278px;
+        }
+    }
+    .printer-btn {
+        display: flex;
+        justify-content: center;
+        padding-top: 25px;
+        a {
+            padding: 30px 4%;
+        }
+    }
+
+    .pc {
+        display: flex;
+        justify-content: center;
+        padding-top: 100px;
+        img{
+            width: 341px;
+            height: 204px;
+        }
+    }
+
+    .pc-btns {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 50px 2%;
+        a {
+            flex: 3;
+            padding: 30px 4%;
+        }
+        p {
+            flex: 1;
+            font-size: 48px;
+            font-weight: 700;
+            font-style: italic;
+            text-align: center;
+        }
+    }
+
+    .phone {
+        display: flex;
+        justify-content: center;
+        padding-top: 50px;
+        img{
+            width: 687px;
+            height: 387px;
+        }
+    }
+    .phone-btn {
+        display: flex;
+        justify-content: center;
+        padding-top: 25px;
+        a {
+            padding: 30px 4%;
+        }
+    }
+
+    
+}
+
+.final-caller {
+    margin-top: 150px;
+    padding: 150px 0;
+    background: $blue-gradient;
+    p {
+        color: white;
+        text-align: center;
+        font-size: 24px;
+        font-weight: 400;
+    }
+    .hope {
+        font-size: 48px;
+        font-weight: 700;
+        padding-bottom: 40px;
+    }
+    .btn-wrapper {
+        display: flex;
+        justify-content: center;
+        padding: 70px 0;
+        a {
+            padding: 35px 25%;
+            font-size: 24px;
+            font-weight: 700;
+        }
+    }
+   
+}
+
+@media (max-width: 1440px){
+    .services-heading {
+        padding: 75px 4%;
+    }
+    .picture-box {
+        padding: 0 4%;
+        .printer {
+            img {
+                width: 100px;
+                height: 100px;
+            }
+        }
+        .pc {
+
+        }
+        .phone {
+            img {
+                width: 250px;
+                height: 140px;
+            }
+        }
+    }
+
+    .discover {
+        padding: 10px 4%;
+    }
+}
+@media (max-width: 1024px) { 
+    .services-heading {
+        padding: 25px 4%;
+        p {
+            font-size: 24px;
+        }
+    }
+    .picture-box {
+        .phone {
+            img {
+                width: 100px;
+                height: 56px;
+            }
+            
+        }
+        .pc {
+            img {
+                width: 100px;
+                height: 60px;
+            }
+        }
+        .printer {
+            img {
+                width: 50px;
+                height: 50px;
+            }
+        }
+    }
+    .discover {
+        a {
+            font-size: 12px;
+        }
+    }
+    .click-call {
+        padding-top: 20px;
+
+        p {
+            font-size: 12px;
+        }
+    }
+    .icon-clickers {
+        .printer-btn {
+            a {
+                padding: 15px 4%;
+            }
+        }
+        .pc-btns {
+            flex-wrap: wrap;
+            p {
+                font-size: 24px;
+                margin-top: 1rem;
+            }
+            .break {
+                flex-basis: 100%;
+                height: 0;
+            }
+            a {
+                padding: 15px 4%;
+            }
+        }
+        .phone{
+            img {
+                height: auto;
+            }
+        }
+        .phone-btn {
+            a {
+                padding: 15px 4%;
+            }
+        }
+    }
+    .final-caller {
+        p {
+            font-size: 12px;
+        }
+        .btn-wrapper {
+            a {
+                padding: 15px 25%;
+                font-size: 12px;
+            }
+        }
+    }
+}

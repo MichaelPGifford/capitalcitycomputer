@@ -1,0 +1,28 @@
+.job-container {
+    padding: 50px 10%;
+    .job {
+        padding-bottom: 50px;
+        .position {
+            border-bottom: 1px solid #000;
+            p {
+                font-size: 36px;
+                font-weight: 300;
+                margin-bottom: 0;
+            }
+            span {
+                font-size: 18px;
+                font-weight: 300;
+            }
+        }
+        .avaliable-jobs {
+            padding-top: 15px;
+            ul {
+                list-style-type: none;
+                font-size: 24px;
+                font-weight: 300;
+                padding-left: 1%;
+            }
+        }
+    }
+
+}
